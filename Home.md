@@ -26,5 +26,9 @@ Raspberry Pi.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_gusano.png)
 
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/dibujo_aspa.svg)
+
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/boceto_agarre.svg)
+
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/boceto_base.svg)
 
