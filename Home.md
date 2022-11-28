@@ -1,3 +1,19 @@
-# Proyecto snake
+# Snake robot
 
-hhhh
+## Introducción
+
+Ester robot versátil que será capaz de deslizarse por el suelo, está hecho con piezas estándar diseñadas primero en Inkscape en 2D, exportadas en FreeCAD para ser hechas en 3D y así poder imprimirlas en cualquier impresora 3D con filamentos de material termoplástico el cual sale derretido del extrusor durante la impresión y después se va endureciendo a medida que se va enfriando.
+
+Esta serpiente contiene 6 segmentos accionados por servomotores y unidos por una única pieza diseñada en FreeCAD que será resultado de la 
+unión de diferentes piezas independientes que se acoplarán a distintas partes del servo.
+
+Estos servos están controlados por un Arduino Nano  que estará colocado en la cabeza de la serpiente que será el último servo, alimentados por una pequeña batería.
+
+## Arduino Nano
+
+La razón por la que hemos decicido usar un Arduino en lugar de una Raspberry Pi es que la primera ejecuta inmediatamente la tarea para la que la hemos programado y con una simple batería podremos cargar nuestro programa y ejecutarlo en cualquier sitio, mientras que la segunda requiere de un sistema operativo completo para poder utilizarla de una u otra manera, por lo que su inicio es un poco más lento.
+
+
+Esto tiene una repercusión directa en los proyectos de electrónica. Tareas que pueden realizarse simplemente añadiendo unas líneas de código
+como hacer que un LED se encienda es muy sencillo en Arduino, en cambio, para hacer lo mismo en una Raspberry Pi hay que descargar e instalar las librerías para controlar los puertos donde lo vayas a conectar, compilar el programa y ejecutarlo.
+
