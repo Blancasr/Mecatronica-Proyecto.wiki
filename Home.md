@@ -36,9 +36,9 @@ situadas las piezas en 3D diseñadas en FreeCAD.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_gusano.png)
 
-![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/dibujo_aspa.svg)
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/2D/dibujo_aspa.svg)
 
-![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/boceto_agarre.svg)
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/2D/boceto_agarre.svg)
 
-![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/boceto_base.svg)
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/2D/boceto_base.svg)
 
