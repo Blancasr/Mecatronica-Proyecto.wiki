@@ -40,9 +40,11 @@ situadas las piezas en 3D diseñadas en FreeCAD.
 
 ### Boceto pieza
 
-El robot estará formado por piezas unidas a los diferentes servos pero siendo una única pieza para todos.
+El robot estará formado por piezas unidas a los diferentes servos pero siendo a la vez una única pieza para todos.
+Para que pueda desplazarse sin ningún problema, una opción sería hacer una base con forma de esfera, de tal manera que
+se vaya deslizando por el suelo y quede mejor estéticamente. Las [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png) utilizadas tienen que ser consistentes 
+con lo que pueden soportar los servos, ya que en este caso se están dando uso a los micros.
 
-[medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png)
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base.png)
 
 
