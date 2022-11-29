@@ -63,8 +63,11 @@ no roce con con nada a la hora de desplazarse nuestro robot:
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_hueco.png)
 
+### Pieza aspa
 
-
+Una vez ya tenemos la pieza que va conectada al servo, es necesario diseñar otra pieza que vaya conectada al aspa del siguiente servo
+para que posteriormente se puedan unir ambas y conseguir un movimiento lineal y simultáneo entre todos los servos. En este caso las 
+medidas dependerán del servo que estemos usando, ya que las aspas de cada modelo son distintas.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/pieza_aspa.png)
 
