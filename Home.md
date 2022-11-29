@@ -48,6 +48,7 @@ El robot estará formado por piezas unidas a los diferentes servos pero siendo u
 
 [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/medidas_base_agarre.png)
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_con_agarre.png)
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_hueco.png)
 
 
 
