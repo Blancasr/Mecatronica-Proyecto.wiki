@@ -71,11 +71,15 @@ medidas dependerán del servo que estemos usando, ya que las aspas de cada model
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/pieza_aspa.png)
 
+### Pieza final
 
+Por último, necesitamos la pieza conectora de la que hablábamos antes entre la pieza base con el agarre al servo y la pieza conectada al aspa del siguiente servo. La manera más sencilla de hacer esto sería diseñar una pequeña rampa que una ambas piezas y no interfiera en
+el movimiento final del robot. 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/pieza_final_back.png)
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/pieza_final_front.png)
 
-[medidas_finales](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/2D/boceto_agarre.svg)
+Las medidas usadas para esta pieza son las [siguientes](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/2D/boceto_agarre.svg).
+
 
 
 
