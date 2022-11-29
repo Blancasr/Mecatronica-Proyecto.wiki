@@ -56,6 +56,11 @@ para no interferir en la salida de cada cable que salen de los servos.
 En las siguientes [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png) utilizadas se puede observar como el servo encajaría perfectamente en el agarre que irá unido a la base, y tienen que ser consistentes 
 con lo que pueden soportar los servos, ya que en este caso se están dando uso a los micros y no se puede exceder mucho en el tamaño.
 
+### Cavidad pieza
+
+Para que la pieza no interfiera en el movimiento de cada uno de los servos, es necesario hacer un hueco en la misma para que 
+no roce con con nada a la hora de desplazarse nuestro robot:
+
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_hueco.png)
 
 
