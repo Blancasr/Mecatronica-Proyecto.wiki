@@ -11,6 +11,9 @@ unión de diferentes piezas independientes que se acoplarán a distintas partes 
 
 Estos servos están controlados por un Arduino Nano  que estará colocado en la cabeza de la serpiente que será el último servo, alimentados por una pequeña batería.
 
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_gusano.png)
+
+
 ## Arduino Nano
 
 La razón por la que hemos decicido usar un Arduino en lugar de una Raspberry Pi es que la primera ejecuta inmediatamente la tarea para la que la hemos programado y con una simple batería podremos cargar nuestro programa y ejecutarlo en cualquier sitio, mientras que la segunda requiere de un sistema operativo completo para poder utilizarla de una u otra manera, por lo que su inicio es un poco más lento. 
@@ -34,7 +37,6 @@ las aspas de los servos consecutivamente al principio con diferentes materiales 
 situadas las piezas en 3D diseñadas en FreeCAD.
 
 
-![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_gusano.png)
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/piezas/2D/dibujo_aspa.svg)
 
