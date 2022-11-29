@@ -53,8 +53,8 @@ para no interferir en la salida de cada cable que salen de los servos.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_con_agarre.png)
 
-Las [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png) utilizadas tienen que ser consistentes 
-con lo que pueden soportar los servos, ya que en este caso se están dando uso a los micros.
+En las siguientes [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png) utilizadas se puede observar como el servo encajaría perfectamente en el agarre que irá unido a la base, y tienen que ser consistentes 
+con lo que pueden soportar los servos, ya que en este caso se están dando uso a los micros y no se puede exceder mucho en el tamaño.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_hueco.png)
 
