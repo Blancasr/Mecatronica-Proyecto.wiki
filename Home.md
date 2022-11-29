@@ -23,6 +23,8 @@ También al disponer de micro servos hay que tener en cuenta el tamaño ya que c
 manera óptima, por lo que usar un Arduino Nano es la mejor opción en este aspecto debido a su pequeño tamaño en comparación con una
 Raspberry Pi. 
 
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/raspberry_vs_arduino.png)
+
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_gusano.png)
 
