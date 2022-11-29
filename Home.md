@@ -38,7 +38,10 @@ situadas las piezas en 3D diseñadas en FreeCAD.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/prototipo_inicial.jpeg)
 
-### Bocetos piezas
+### Boceto pieza
+
+El robot estará formado por piezas unidas a los diferentes servos pero siendo una única pieza para todos.
+
 
 
 
