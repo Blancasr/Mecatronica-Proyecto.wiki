@@ -27,6 +27,11 @@ Raspberry Pi.
 
 ## Estructura 
 
+### Prototipo
+
+Para empezar a construir el modelo del robot, primero hacemos un pequeño prototipo de lo que será finalmente, uniendo
+las aspas de los servos consecutivamente al principio con diferentes materiales como clips y celo en el que posteriormente irán 
+situadas las piezas en 3D diseñadas en FreeCAD.
 
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_gusano.png)
