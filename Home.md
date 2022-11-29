@@ -38,18 +38,24 @@ situadas las piezas en 3D diseñadas en FreeCAD.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/prototipo_inicial.jpeg)
 
-### Boceto pieza
+### Pieza base
 
 El robot estará formado por piezas unidas a los diferentes servos pero siendo a la vez una única pieza para todos.
 Para que pueda desplazarse sin ningún problema, una opción sería hacer una base con forma de esfera, de tal manera que
-se vaya deslizando por el suelo y quede mejor estéticamente. Las [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png) utilizadas tienen que ser consistentes 
-con lo que pueden soportar los servos, ya que en este caso se están dando uso a los micros.
+se vaya deslizando por el suelo y quede mejor estéticamente. 
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base.png)
 
+### Pieza agarre
 
-[medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/medidas_base_agarre.png)
+Cada pieza irá enganchada a cada uno de los servos con un agarre que se adapte al servo que estemos usando con sus respectivas [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/medidas_base_agarre.png) y con un saliente
+para no interferir en la salida de cada cable que salen de los servos.
+
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_con_agarre.png)
+
+Las [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png) utilizadas tienen que ser consistentes 
+con lo que pueden soportar los servos, ya que en este caso se están dando uso a los micros.
+
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_hueco.png)
 
 
