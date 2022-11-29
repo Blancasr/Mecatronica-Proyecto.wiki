@@ -42,11 +42,15 @@ situadas las piezas en 3D diseñadas en FreeCAD.
 
 El robot estará formado por piezas unidas a los diferentes servos pero siendo una única pieza para todos.
 
-[medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/medidas_base_agarre.png)
+[medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png)
+
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base.png)
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_con_agarre.png)
+
+[medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/medidas_base_agarre.png)
+
 
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/pieza_aspa.png)
