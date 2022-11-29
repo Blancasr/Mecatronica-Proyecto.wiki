@@ -25,6 +25,9 @@ Raspberry Pi.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/raspberry_vs_arduino.png)
 
+## Estructura 
+
+
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_gusano.png)
 
