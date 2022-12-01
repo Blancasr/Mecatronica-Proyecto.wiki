@@ -1,6 +1,4 @@
-# Snake robot
-
-## Introducción
+# Introducción
 
 Nuestro proyecto consiste en un robot articulado con forma de serpiente. Este robot se mueve de forma análoga a este tipo de animales, usando un conjunto de servo-motores sincronizados.
 
@@ -14,23 +12,24 @@ Estos servos están controlados por un Arduino Nano  que estará colocado en la 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_gusano.png)
 
 
-## Arduino Nano
+# Procesado de código
+
+Cuando empezamos a debatir el diseño, se plantearon las opciones de usar la placa Raspberry Pi 4 o la opción de usar una placa arduino para comandar las órdenes de la serpiente. Dentro de la opción de arduino también diferenciamos la posibilidad de usar una placa arduino uno o comprar una más pequeña para que el diseño fusese más ligero como podría ser la placa Arduino Nano
 
 La razón por la que hemos decicido usar un Arduino en lugar de una Raspberry Pi es que la primera ejecuta inmediatamente la tarea para la que la hemos programado y con una simple batería podremos cargar nuestro programa y ejecutarlo en cualquier sitio, mientras que la segunda requiere de un sistema operativo completo para poder utilizarla de una u otra manera, por lo que su inicio es un poco más lento. 
-
 
 Esto tiene una repercusión directa en los proyectos de electrónica. Tareas que pueden realizarse simplemente añadiendo unas líneas de código
 como hacer que un LED se encienda es muy sencillo en Arduino, en cambio, para hacer lo mismo en una Raspberry Pi hay que descargar e instalar las librerías para controlar los puertos donde lo vayas a conectar, compilar el programa y ejecutarlo.
 
 También al disponer de micro servos hay que tener en cuenta el tamaño ya que con mucho peso no podrán ser capaces de desplazarse de 
 manera óptima, por lo que usar un Arduino Nano es la mejor opción en este aspecto debido a su pequeño tamaño en comparación con una
-Raspberry Pi. 
+Raspberry Pi o una Arduino Uno. 
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/raspberry_vs_arduino.png)
 
-## Estructura 
+# Estructura 
 
-### Prototipo inicial
+## Prototipo inicial
 
 Para empezar a construir el modelo del robot, primero hacemos un pequeño prototipo de lo que será finalmente, uniendo
 las aspas de los servos consecutivamente al principio con diferentes materiales como clips y celo en el que posteriormente irán 
@@ -38,7 +37,7 @@ situadas las piezas en 3D diseñadas en FreeCAD.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/prototipo_inicial.jpeg)
 
-### Pieza base
+## Pieza base
 
 El robot estará formado por piezas unidas a los diferentes servos pero siendo a la vez una única pieza para todos.
 Para que pueda desplazarse sin ningún problema, una opción sería hacer una base con forma de esfera, de tal manera que
@@ -46,7 +45,7 @@ se vaya deslizando por el suelo y quede mejor estéticamente.
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base.png)
 
-### Pieza agarre
+## Pieza agarre
 
 Cada pieza irá enganchada a cada uno de los servos con un agarre que se adapte al servo que estemos usando con sus respectivas [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/medidas_base_agarre.png) y con un saliente
 para no interferir en la salida de cada cable que salen de los servos.
@@ -56,14 +55,14 @@ para no interferir en la salida de cada cable que salen de los servos.
 En las siguientes [medidas](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/diagrama_base.png) utilizadas se puede observar como el servo encajaría perfectamente en el agarre que irá unido a la base, y tienen que ser consistentes 
 con lo que pueden soportar los servos, ya que en este caso se están dando uso a los micros y no se puede exceder mucho en el tamaño.
 
-### Cavidad pieza
+## Cavidad pieza
 
 Para que la pieza no interfiera en el movimiento de cada uno de los servos, es necesario hacer un hueco en la misma para que 
 no roce con con nada a la hora de desplazarse nuestro robot:
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/base_hueco.png)
 
-### Pieza aspa
+## Pieza aspa
 
 Una vez ya tenemos la pieza que va conectada al servo, es necesario diseñar otra pieza que vaya conectada al aspa del siguiente servo
 para que posteriormente se puedan unir ambas y conseguir un movimiento lineal y simultáneo entre todos los servos. En este caso las 
@@ -71,7 +70,7 @@ medidas dependerán del servo que estemos usando, ya que las aspas de cada model
 
 ![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/pieza_aspa.png)
 
-### Pieza final
+## Pieza final
 
 Por último, necesitamos la pieza conectora de la que hablábamos antes entre la pieza base con el agarre al servo y la pieza conectada al aspa del siguiente servo. La manera más sencilla de hacer esto sería diseñar una pequeña rampa que una ambas piezas y no interfiera en
 el movimiento final del robot. 
