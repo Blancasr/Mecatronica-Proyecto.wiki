@@ -7,7 +7,7 @@
 [Blanca Soria Rubio](https://github.com/Blancasr)
 
 
-![](https://github.com/RubiMonti/Mecatronica-2022-2023/blob/main/Logo-urjc.png?raw=true)
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/urjc_logo.png)
 
 # Licencia
-![](https://github.com/RubiMonti/Mecatronica-2022-2023/blob/main/license.png?raw=true)
+![](https://github.com/Blancasr/Mecatronica-Proyecto/blob/main/images/license.png)
